@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment</title>
+  <link rel="stylesheet" href="style.css">
+<!----  <link rel="preconnect" href="https://fonts.googleapis.com"> 
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet"> --->
+</head>
+<body>
+
+
+  <nav>
+    <div class="head">
+      <div class="child_1">
+        <img src="logo_pic.webp" alt="Logo" width="60">
+        <h1>Protfolio</h1>
+      </div>
+
+      <div class="child_2">
+        <ul id="menu">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Profile</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+    <img class="fb_logo _agiv img" src="https://static.xx.fbcdn.net/rsrc.php/y1/r/4lCu2zih0ca.svg" alt="Facebook">
+ 
+<!--  Sign up page -->
+  <div class="child_3">
+    <h2>Create a new account</h2>
+    <p>It's quick and easy.</p>
+
+    <form id="signupForm">
+      <div class="form-row">
+        <input type="text" name="firstName" placeholder="First name" >
+        <input type="text" name="surname" placeholder="Surname" >
+      </div>
+
+      <div class="form-section">
+        <label class="form-label">Date of birth</label>
+        <div class="form-row">
+          <select name="day" id="day"></select>
+          <select name="month" id="month">
+            <option>Jan</option>
+            <option>Feb</option>
+            <option>Mar</option>
+            <option>Apr</option>
+            <option>May</option>
+            <option>Jun</option>
+            <option>Jul</option>
+            <option>Aug</option>
+            <option>Sep</option>
+            <option>Oct</option>
+            <option>Nov</option>
+            <option>Dec</option>
+          </select>
+          <select name="year" id="year"></select>
+        </div>
+      </div>
+      <div class="form-section">
+        <label class="form-label">Gender</label>
+        <div class="gender-options">
+          <label class="gender-choice">
+            <span>Female</span>
+            <input type="radio" name="gender" value="Female">
+          </label>
+          <label class="gender-choice">
+            <span>Male</span>
+            <input type="radio" name="gender" value="Male">
+          </label>
+          <label class="gender-choice">
+            <span>Custom</span>
+            <input type="radio" name="gender" value="Custom">
+          </label>
+        </div>
+      </div>
+      <input type="text" name="email" placeholder="Mobile number or email address" >
+      <input type="password" name="password" placeholder="New password" >
+      <div class="disscription">
+        <p>People who use our service may have uploaded your contact information to Facebook. Learn more.
+      <br>
+      <br>
+    By clicking Sign Up, you agree to our Terms, Privacy Policy and Cookies Policy. You may receive SMS notifications from us and can opt out at any time.
+
+</p>
+</div>
+
+      <button type="submit" id="btn">Sign Up</button>
+      <a href="#">Already have an account?</a>
+    </form>
+</div>    
+  <script src="app.js"></script>
+</body>
+
+</html>
